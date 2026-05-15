@@ -8,7 +8,12 @@
 		return a*b;
 	}
 
-	module.export={
+	function areaCerchio( r ){
+		return r*r*3.14;
+	}
+ 
+	module.exports={
 		areaRettangolo:areaRettangolo,
-		areaQuadrato:areaQuadrato
+		areaQuadrato:areaQuadrato,
+		areaCerchio:areaCerchio
 	};
