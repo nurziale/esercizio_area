@@ -1,0 +1,6 @@
+# File temporanei
+*.tmp
+*.log
+
+#Cartella dei pacchet Node.js
+node_modules/
